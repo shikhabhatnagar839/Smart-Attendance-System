@@ -1,0 +1,57 @@
+Date,Time,Subject,Roll No,Name,Status,Confidence
+2026-11-24,13:15:24,ECE,0905EC231001,Aatha Kushwah,Present,0.77
+2026-11-24,13:23:53,147,0905EC231001,Aatha Kushwah,Present,0.73
+2026-11-24,13:41:05,ere,0905EC231001,Aatha Kushwah,Present,Manual
+2026-11-24,13:41:05,ere,101,medam,Present,Manual
+2026-11-24,13:41:05,ere,0905EC231256,Shikha Bhatnagar,Present,Manual
+2026-11-24,14:28:21,1212,0905EC231001,Aatha Kushwah,Present,0.83
+2026-11-24,14:40:24,asdfghjk,0905EC231018,Gaurav Prajapati,Present,0.72
+2026-11-24,14:49:38,124,0905EC231018,Gaurav Prajapati,Present,0.82
+2026-11-24,14:49:38,124,0905EC231001,Aastha Kushwah,Present,0.80
+2026-11-24,14:58:39,lkjhg,0905EC231018,Gaurav Prajapati,Present,0.75
+2026-11-24,16:21:15,asdsasdasd,0905EC231018,Gaurav Prajapati,Present,0.81
+2026-11-24,16:21:15,asdsasdasd,0905EC231001,Aastha Kushwah,Present,0.66
+2026-11-24,18:28:49,edcdedc,0905EC231256,Shikha Bhatnagar,Present,0.82
+2026-11-24,18:28:49,edcdedc,0905EC231001,Aastha Kushwah,Present,0.82
+2026-11-24,18:28:49,edcdedc,0905EC231018,Gaurav Prajapati,Present,0.72
+2026-11-24,18:28:49,edcdedc,akash,231007,Present,Manual
+2026-11-24,19:29:22,vbv,0905EC231018,Gaurav Prajapati,Present,0.69
+2026-11-24,22:29:40,Control System,0905EC231018,Gaurav Prajapati,Present,0.75
+2026-11-24,22:33:21,rgt,101,medam,Present,0.65
+2026-11-24,22:33:21,rgt,0905EC231018,Gaurav Prajapati,Present,0.54
+2026-11-24,22:36:23,tttt,0905EC231018,Gaurav Prajapati,Present,0.55
+2026-11-24,22:36:23,tttt,101,medam,Present,0.66
+2026-11-24,22:58:17,Power point,0905EC231018,Gaurav Prajapati,Present,0.65
+2026-11-24,22:58:17,Power point,101,medam,Present,0.71
+2026-11-24,22:58:17,Power point,0905EC231256,Shikha Bhatnagar,Present,Manual
+2026-11-25,10:41:21,dede,0905EC231256,Shikha Bhatnagar,Present,0.70
+2026-11-25,10:41:21,dede,0905EC231018,Gaurav Prajapati,Present,0.78
+2026-11-25,16:36:15,qwqwq,0905EC231018,Gaurav Prajapati,Present,0.79
+2026-11-25,16:39:20,qwwwwwwwwwwwwww,101,medam,Present,Manual
+2026-11-25,16:42:09,poiuytrewq,0905EC231256,Shikha Bhatnagar,Present,0.82
+2026-11-25,16:42:09,poiuytrewq,0905EC231001,Aastha Kushwah,Present,0.82
+2026-11-25,16:42:09,poiuytrewq,0905EC231018,Gaurav Prajapati,Present,0.72
+2026-11-26,14:17:49,Royal ITI Dabra,100,Aadi sir,Present,0.81
+2026-11-26,14:17:49,Royal ITI Dabra,0905EC231018,Gaurav Prajapati,Present,0.82
+2026-12-03,13:56:19,sourabh,0905EC231018,Gaurav Prajapati,Present,0.83
+2026-12-03,13:56:19,sourabh,0905EC231055,Tanushka Kushwah,Present,0.68
+2026-12-08,11:54:20,g,0905EC231018,Gaurav Prajapati,Present,0.83
+2026-12-08,12:01:20,qaqaqaqa,0905EC231001,Aastha Kushwah,Present,0.65
+2026-12-08,12:01:20,qaqaqaqa,0905EC231018,Gaurav Prajapati,Present,0.74
+2026-12-08,12:04:02,edc,100,Aadi sir,Present,Manual
+2026-12-13,15:28:26,rtyu,101,medam,Present,0.65
+2026-12-13,15:28:26,rtyu,0905EC231018,Gaurav Prajapati,Present,0.62
+2026-12-13,15:47:06,12345678,0905EC231018,Gaurav Prajapati,Present,0.77
+2026-12-13,15:47:06,12345678,0905EC231256,Shikha Bhatnagar,Present,0.62
+2026-12-13,15:47:06,12345678,0905EC231001,Aastha Kushwah,Present,0.72
+2026-12-13,15:47:06,12345678,101,medam,Present,Manual
+2026-12-13,15:47:06,12345678,100,Aadi sir,Present,Manual
+2026-12-13,16:52:20,1,0905EC231256,Shikha Bhatnagar,Present,0.79
+2026-12-13,16:52:20,1,0905EC231001,Aastha Kushwah,Present,0.73
+2026-12-13,16:52:20,1,0905EC231018,Gaurav Prajapati,Present,0.72
+2026-12-13,17:01:44,dca,0905EC231001,Aastha Kushwah,Present,0.60
+2026-12-13,17:01:44,dca,0905EC231018,gau,Present,Manual
+2026-12-13,17:03:43,data,0905EC231256,Shikha Bhatnagar,Present,0.75
+2026-12-13,17:03:43,data,0905EC231001,Aastha Kushwah,Present,0.73
+2026-12-13,17:03:43,data,0905EC231018,Gaurav Prajapati,Present,Manual
+2026-12-13,17:05:29,er,0905EC231001,Aastha Kushwah,Present,Manual
